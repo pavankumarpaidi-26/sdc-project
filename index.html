@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="utf-8">
+  <link href="images/5ebe1d78c_logo.png" rel="icon" type="image/svg+xml">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <link href="https://excellent-civic-fix-flow.base44.app/manifest.json" rel="manifest">
+  <title>
+   CivicFix
+  </title>
+  <script crossorigin="" src="js/index-Bx7cM4OZ.js" type="module">
+  </script>
+  <link crossorigin="" href="css/index-riW0qQcP.css" rel="stylesheet">
+  <script type="module">
+   if (window.self === window.top) {
+  let lastPath = "";
+  function getPageNameFromPath(path) {
+    const segments = path.split("/").filter(Boolean);
+    return segments[0] || null;
+  }
+  function trackPageView() {
+    const path = window.location.pathname;
+    if (path === lastPath) return;
+    lastPath = path;
+    const pageName = getPageNameFromPath(path) || "home";
+    const appId = "69aff7b72db2bbfd59796fb0";
+    if (!appId) return;
+    fetch(`/app-logs/${appId}/log-user-in-app/${pageName}`, {
+      method: "POST",
+    }).catch(() => {});
+  }
+  const originalPushState = history.pushState.bind(history);
+  history.pushState = function (...args) {
+    originalPushState(...args);
+    trackPageView();
+  };
+  const originalReplaceState = history.replaceState.bind(history);
+  history.replaceState = function (...args) {
+    originalReplaceState(...args);
+    trackPageView();
+  };
+  window.addEventListener("popstate", trackPageView);
+  trackPageView();
+}
+  </script>
+  <meta content="CivicFix" property="og:title">
+  <meta content="A streamlined portal for citizens to report local infrastructure issues, track resolutions in real-time, and collaborate with government officials to build better communities." property="og:description">
+  <meta content="images/5ebe1d78c_logo_1.png" property="og:image">
+  <meta content="https://excellent-civic-fix-flow.base44.app" property="og:url">
+  <meta content="website" property="og:type">
+  <meta content="CivicFix" property="og:site_name">
+  <meta content="summary_large_image" name="twitter:card">
+  <meta content="CivicFix" name="twitter:title">
+  <meta content="A streamlined portal for citizens to report local infrastructure issues, track resolutions in real-time, and collaborate with government officials to build better communities." name="twitter:description">
+  <meta content="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/render/image/public/base44-prod/public/69aff7b72db2bbfd59796fb0/5ebe1d78c_logo.png?width=1200&height=630&resize=contain" name="twitter:image">
+  <meta content="https://excellent-civic-fix-flow.base44.app" name="twitter:url">
+  <meta content="A streamlined portal for citizens to report local infrastructure issues, track resolutions in real-time, and collaborate with government officials to build better communities." name="description">
+  <meta content="yes" name="mobile-web-app-capable">
+  <meta content="black" name="apple-mobile-web-app-status-bar-style">
+  <meta content="CivicFix" name="apple-mobile-web-app-title">
+  <meta content="noindex, nofollow" name="robots">
+  <script async="true" data-app-id="69aff7b72db2bbfd59796fb0" data-platform-url="https://app.base44.com" src="js/badge.js">
+  </script>
+ </head>
+ <body>
+  <div id="root">
+  </div>
+ 
+
+</body></html>
